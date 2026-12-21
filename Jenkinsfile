@@ -33,7 +33,7 @@ pipeline {
     success {
       script {
         if (params.triggerDockerScout) {
-          build job: 'docker-image_docker-scout/master', wait: false, parameters: [string(name: 'version', value: "${params.version}")]
+          build job: 'docker-image_docker-scout/main', wait: false, parameters: [string(name: 'version', value: "${params.version}")]
         }
       }
     }
