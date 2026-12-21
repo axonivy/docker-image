@@ -4,6 +4,6 @@
     "local>axonivy/renovate-config"
   ],
   "baseBranchPatterns": [
-    "master"
+    "main"
   ]
 }
